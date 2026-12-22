@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("library-server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4362eef0018424674b30f7324f7e672711dc871d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81fed13d4325ba5ba6d7f94bcc72d4d842c4584b")]
 [assembly: System.Reflection.AssemblyProductAttribute("library-server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("library-server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

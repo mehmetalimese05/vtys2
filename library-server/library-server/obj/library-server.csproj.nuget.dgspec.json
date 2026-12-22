@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\Proje\\library-server\\library-server\\library-server.csproj": {}
+    "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\vtys2\\library-server\\library-server\\library-server.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\Proje\\library-server\\library-server\\library-server.csproj": {
+    "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\vtys2\\library-server\\library-server\\library-server.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\Proje\\library-server\\library-server\\library-server.csproj",
+        "projectUniqueName": "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\vtys2\\library-server\\library-server\\library-server.csproj",
         "projectName": "library-server",
-        "projectPath": "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\Proje\\library-server\\library-server\\library-server.csproj",
+        "projectPath": "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\vtys2\\library-server\\library-server\\library-server.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\Proje\\library-server\\library-server\\obj\\",
+        "outputPath": "C:\\Users\\User\\Desktop\\ali_masaüstü\\Derslerim\\4.1\\Veri Tabanı ve Yönetim Sistemleri 2\\vtys2\\library-server\\library-server\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
